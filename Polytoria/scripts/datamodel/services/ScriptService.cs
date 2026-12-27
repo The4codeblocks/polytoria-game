@@ -685,4 +685,10 @@ public sealed partial class ScriptService : Instance
 			);
 		}
 	}
+
+	[ScriptMethod]
+	public void KillYourself([ScriptingCaller] Script caller)
+	{
+		caller.Destroy();
+	}
 }
